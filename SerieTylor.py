@@ -27,9 +27,12 @@ def calcular_coeficientes(f_expr, c, n): #aqui se calcularan los coeficientes de
 
     return coeficientes
 
-def construir_polinomio(coeficientes, c):#aqui se construira el polinomio de Taylor a partir de los coeficientes obtenidos
+def construir_polinomio(coeficientes, c): #aqui se construira el polinomio de Taylor a partir de los coeficientes obtenidos
+    polinomio = 0
+    for grado, coeficiente in enumerate(coeficientes):
+        polinomio += coeficiente * (x - c)**grado
+    return polinomio
 
-    pass
 
 
 def mostrar_resultado(polinomio, c, n):#Aqui se mostrara el resultado final del polinomio de Taylor
