@@ -3,10 +3,13 @@ from sympy import symbols, diff, factorial, sympify
 x = symbols('x')
 
 
-
-def obtener_parametros(): #Aqui se leeran los datos de entrada, la funcion, el punto c y el grado n del polinomio
-    
-    pass
+#Aqui se leeran los datos de entrada, la funcion, el punto c y el grado n del polinomio
+def obtener_parametros():
+    funcion = input("Ingrese la función f(x): ")
+    f_expr = sympify(funcion)
+    c = float(input("Ingrese el punto c: "))
+    n = int(input("Ingrese el grado n del polinomio: "))
+    return f_expr, c, n
 
 
 
